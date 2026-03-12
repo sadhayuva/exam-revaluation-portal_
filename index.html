@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>University Revaluation Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body id="body" class="login-bg">
+
+<header>
+<h2>University Revaluation Portal</h2>
+</header>
+
+<!-- LOGIN -->
+
+<section id="login" class="card">
+
+<h3>Student Login</h3>
+
+<input placeholder="Register Number">
+<input placeholder="Subject Code">
+<input placeholder="Department">
+
+<select>
+<option>Select Subject</option>
+<option>Mathematics</option>
+<option>Physics</option>
+<option>Programming</option>
+</select>
+
+<button onclick="showFront()">View My Paper</button>
+
+</section>
+
+
+
+<!-- FRONT PAGE -->
+
+<section id="front" class="card hidden">
+
+<h3>Total Marks</h3>
+
+<p><b>Register No:</b> 23AD101</p>
+<p><b>Subject:</b> Mathematics</p>
+<p><b>Marks:</b> 72</p>
+
+<button onclick="showBooklet()">View Full Answer Booklet</button>
+<button onclick="reload()">Exit</button>
+
+</section>
+
+
+
+<!-- BOOKLET -->
+
+<section id="booklet" class="card hidden">
+
+<h3>Answer Script</h3>
+
+<p>Scanned Answer Booklet</p>
+
+<button onclick="showRevaluation()">Apply for Revaluation</button>
+
+</section>
+
+
+
+<!-- REVALUATION -->
+
+<section id="revaluation" class="card hidden">
+
+<h3>Revaluation Request</h3>
+
+<p>Fee: ₹300</p>
+
+<button onclick="showPayment()">Proceed to Payment</button>
+
+</section>
+
+
+
+<!-- PAYMENT -->
+
+<section id="payment" class="card hidden">
+
+<h3>Payment</h3>
+
+<select>
+<option>UPI</option>
+<option>Card</option>
+<option>Net Banking</option>
+</select>
+
+<button onclick="success()">Pay Now</button>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
